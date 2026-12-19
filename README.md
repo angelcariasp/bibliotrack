@@ -1,2 +1,2 @@
-# bibliotrack
-un programa destinado para ayudar a organizar una biblioteca
+# BiblioTrack - Sistema de Gestión Biblioteca 
+un programa destinado para la gestión de una biblioteca 
